@@ -36,7 +36,6 @@ _Live capture — TikTok Pro Android `passport/email/send_code/` intercepted in 
 
 | | |
 |:--|:--|
-| 🔓 **Full pinning bypass** | Cronet/TTNet **and** `libvcn` video-CDN pinning both defeated |
 | ⚙️ **Dual-ABI — 32-bit *and* 64-bit** | Patches **`arm64-v8a` AND `armeabi-v7a`** — most bypasses are 64-bit only |
 | 🔐 **Login flow works** | Passport / OTP / registration captured in cleartext |
 | 🧬 **Signing headers in the clear** | `x-argus`, `x-gorgon`, `x-ladon`, `x-khronos` visible unencrypted |
